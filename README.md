@@ -6,20 +6,25 @@ Updates are downloaded, verified, and installed automatically inside the POS app
 
 ---
 
-## What's New in v0.9.41
-
-### Features
-- Added optional **Default Selling Price** on inventory items that automatically calculates and pre-fills the needed discount % in Billing (editable anytime in Inventory or on the bill, plus CSV import/export and Owner Live visibility).
-- Added configurable **Receipt Text Size** (`11px`–`16px`, defaulting to a larger, clearer `14px`) under **Settings → POS & Printer**, with matching **Test Print** output.
-- Added ready-to-import Duco automotive retail price list (`data/duco-inventory.csv`).
+## What's New in v0.9.42
 
 ### Patches
-- Allowed discounts above an item's Max Discount % in Billing with clear inline warnings, checkout confirmation, and owner audit logging instead of blocking the sale.
-- Replaced the two-box Credit Customer filter and dropdown in Billing with a single searchable Credit Customer picker, and removed the unused optional bill remark field.
+- Fixed default selling price rounding drift in Billing by billing at the exact default selling price to the cent (while still displaying MRP, equivalent discount %, and applying the automatic 3% Card Fee rule accurately).
 
 ---
 
 ## Previous Releases
+
+### v0.9.41
+
+#### Features
+- Added optional **Default Selling Price** on inventory items that automatically calculates and pre-fills the needed discount % in Billing (editable anytime in Inventory or on the bill, plus CSV import/export and Owner Live visibility).
+- Added configurable **Receipt Text Size** (`11px`–`16px`, defaulting to a larger, clearer `14px`) under **Settings → POS & Printer**, with matching **Test Print** output.
+- Added ready-to-import Duco automotive retail price list (`data/duco-inventory.csv`).
+
+#### Patches
+- Allowed discounts above an item's Max Discount % in Billing with clear inline warnings, checkout confirmation, and owner audit logging instead of blocking the sale.
+- Replaced the two-box Credit Customer filter and dropdown in Billing with a single searchable Credit Customer picker, and removed the unused optional bill remark field.
 
 ### v0.9.40
 
