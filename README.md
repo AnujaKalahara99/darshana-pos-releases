@@ -6,19 +6,30 @@ Updates are downloaded, verified, and installed automatically inside the POS app
 
 ---
 
-## What's New in v0.9.40
+## What's New in v0.9.41
 
 ### Features
-- Added per-product selling units (`pcs`, `kg`, `g`, `L`, `ml`, `m`, `ft`, `in`, `roll`, `box`, `bag`, `sheet`, `pair`, `set`, plus custom units) with fractional quantities for measured hardware items and quick sub-unit entry in Billing (`kg↔g`, `L↔ml`, `m↔cm`, `ft↔in`).
-- Added live item name auto-suggestions while adding or editing inventory items, showing existing similar products with quick **Edit** and **Copy** actions.
-- Added automatic End-of-Day compressed SQLite cloud snapshots to private Supabase Storage (`pos-backups`) daily at 8:30 PM SLST and on app close, with manual upload and snapshot history in Settings.
+- Added optional **Default Selling Price** on inventory items that automatically calculates and pre-fills the needed discount % in Billing (editable anytime in Inventory or on the bill, plus CSV import/export and Owner Live visibility).
+- Added configurable **Receipt Text Size** (`11px`–`16px`, defaulting to a larger, clearer `14px`) under **Settings → POS & Printer**, with matching **Test Print** output.
+- Added ready-to-import Duco automotive retail price list (`data/duco-inventory.csv`).
 
 ### Patches
-- Updated 80mm thermal receipts, CSV import/export, GRN stock-in, EOD/EOM reports, and Owner Live dashboard to display fractional quantities and units consistently.
+- Allowed discounts above an item's Max Discount % in Billing with clear inline warnings, checkout confirmation, and owner audit logging instead of blocking the sale.
+- Replaced the two-box Credit Customer filter and dropdown in Billing with a single searchable Credit Customer picker, and removed the unused optional bill remark field.
 
 ---
 
 ## Previous Releases
+
+### v0.9.40
+
+#### Features
+- Added per-product selling units (`pcs`, `kg`, `g`, `L`, `ml`, `m`, `ft`, `in`, `roll`, `box`, `bag`, `sheet`, `pair`, `set`, plus custom units) with fractional quantities for measured hardware items and quick sub-unit entry in Billing (`kg↔g`, `L↔ml`, `m↔cm`, `ft↔in`).
+- Added live item name auto-suggestions while adding or editing inventory items, showing existing similar products with quick **Edit** and **Copy** actions.
+- Added automatic End-of-Day compressed SQLite cloud snapshots to private Supabase Storage (`pos-backups`) daily at 8:30 PM SLST and on app close, with manual upload and snapshot history in Settings.
+
+#### Patches
+- Updated 80mm thermal receipts, CSV import/export, GRN stock-in, EOD/EOM reports, and Owner Live dashboard to display fractional quantities and units consistently.
 
 ### v0.9.32
 
