@@ -6,14 +6,19 @@ Updates are downloaded, verified, and installed automatically inside the POS app
 
 ---
 
-## What's New in v0.9.42
+## What's New in v0.9.43
 
 ### Patches
-- Fixed default selling price rounding drift in Billing by billing at the exact default selling price to the cent (while still displaying MRP, equivalent discount %, and applying the automatic 3% Card Fee rule accurately).
+- Fixed thermal receipts clipping on the right edge of 80mm printers by aligning print page/body width to the 72mm printable head (`69mm` left-aligned on print) and keeping the 4-column item values safely within margins even at larger receipt text sizes.
 
 ---
 
 ## Previous Releases
+
+### v0.9.42
+
+#### Patches
+- Fixed default selling price rounding drift in Billing by billing at the exact default selling price to the cent (while still displaying MRP, equivalent discount %, and applying the automatic 3% Card Fee rule accurately).
 
 ### v0.9.41
 
